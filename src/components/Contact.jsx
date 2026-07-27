@@ -32,7 +32,14 @@ function Contact() {
             <FaLinkedin className="hover:text-cyan-400 transition" />
           </a>
 
-          <a href="shahana8281@gmail.com">
+          {/* <a href="mailto:shahana8281@gmail.com">
+            <FaEnvelope className="hover:text-cyan-400 transition" />
+          </a> */}
+          <a
+            href="https://mail.google.com/mail/?view=cm&to=shahana8281@gmail.com"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
             <FaEnvelope className="hover:text-cyan-400 transition" />
           </a>
 
